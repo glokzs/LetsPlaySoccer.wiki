@@ -1,0 +1,1 @@
+[UseCase diagram](https://drive.google.com/file/d/1WTkaSG9Leku4M2Xh3hYZa_djUxjoyP-G/view?usp=sharing)
