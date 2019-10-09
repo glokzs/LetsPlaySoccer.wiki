@@ -1,3 +1,4 @@
+[Техническое задание (ТЗ)](https://docs.google.com/document/d/1OV8_hVSHtpNfVErjFd1_EGR3fsNRqxiWBftGIHBLjC4/edit)
 
 ### UseCase диаграмма 
 [ссылка на UseCase diagram](https://drive.google.com/file/d/1WTkaSG9Leku4M2Xh3hYZa_djUxjoyP-G/view?usp=sharing)
